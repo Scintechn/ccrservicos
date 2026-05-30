@@ -1,4 +1,5 @@
 import { Logo } from "./Logo";
+import { WhatsAppLink } from "./WhatsAppLink";
 import { business, whatsappLink } from "@/lib/business";
 import { MessageCircle, Phone, MapPin } from "lucide-react";
 
@@ -21,15 +22,14 @@ export function Footer() {
             </h4>
             <ul className="mt-4 space-y-3 text-sm">
               <li>
-                <a
+                <WhatsAppLink
+                  location="footer"
                   href={whatsappLink()}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-navy-300 transition hover:text-white"
                 >
                   <MessageCircle className="h-4 w-4 text-whatsapp" aria-hidden="true" />
                   {business.whatsapp.display}
-                </a>
+                </WhatsAppLink>
               </li>
               <li>
                 <a

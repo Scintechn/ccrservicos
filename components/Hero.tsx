@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { WhatsAppLink } from "./WhatsAppLink";
 import { whatsappLink } from "@/lib/business";
 import { MessageCircle, MapPin, ShieldCheck, Hammer } from "lucide-react";
 
@@ -48,15 +49,14 @@ export function Hero() {
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a
+            <WhatsAppLink
+              location="hero"
               href={whatsappLink()}
-              target="_blank"
-              rel="noopener noreferrer"
               className="group inline-flex h-14 items-center justify-center gap-3 rounded-full bg-whatsapp px-7 text-base font-semibold text-white shadow-lg shadow-whatsapp/30 transition hover:bg-whatsapp-dark"
             >
               <MessageCircle className="h-5 w-5" strokeWidth={2.2} aria-hidden="true" />
               Falar Connosco por WhatsApp
-            </a>
+            </WhatsAppLink>
             <a
               href="#servicos"
               className="inline-flex h-14 items-center justify-center rounded-full border border-white/20 px-6 text-base font-medium text-white transition hover:bg-white/10"

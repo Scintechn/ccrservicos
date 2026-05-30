@@ -1,3 +1,4 @@
+import { WhatsAppLink } from "./WhatsAppLink";
 import { whatsappLink } from "@/lib/business";
 import { MessageCircle, Sparkles } from "lucide-react";
 
@@ -29,17 +30,16 @@ export function FinalCTA() {
           </p>
 
           <div className="mt-9 flex justify-center">
-            <a
+            <WhatsAppLink
+              location="final_cta"
               href={whatsappLink()}
-              target="_blank"
-              rel="noopener noreferrer"
               className="group inline-flex h-16 items-center justify-center gap-3 rounded-full bg-white px-8 text-base font-bold text-navy-900 shadow-2xl shadow-navy-900/20 transition hover:bg-navy-50 sm:text-lg"
             >
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-whatsapp text-white transition group-hover:scale-110">
                 <MessageCircle className="h-5 w-5" strokeWidth={2.4} aria-hidden="true" />
               </span>
               Solicitar Orçamento Grátis via WhatsApp
-            </a>
+            </WhatsAppLink>
           </div>
         </div>
       </div>
