@@ -1,5 +1,6 @@
 import { Logo } from "./Logo";
 import { WhatsAppLink } from "./WhatsAppLink";
+import { PhoneLink } from "./PhoneLink";
 import { business, whatsappLink } from "@/lib/business";
 import { MessageCircle, Phone, MapPin } from "lucide-react";
 
@@ -32,13 +33,14 @@ export function Footer() {
                 </WhatsAppLink>
               </li>
               <li>
-                <a
+                <PhoneLink
+                  location="footer"
                   href={business.phone.mobile.href}
                   className="inline-flex items-center gap-2 text-navy-300 transition hover:text-white"
                 >
                   <Phone className="h-4 w-4 text-brand-500" aria-hidden="true" />
                   {business.phone.mobile.display}
-                </a>
+                </PhoneLink>
               </li>
               <li className="inline-flex items-start gap-2 text-navy-300">
                 <MapPin className="mt-0.5 h-4 w-4 text-brand-500" aria-hidden="true" />

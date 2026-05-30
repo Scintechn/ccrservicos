@@ -1,5 +1,6 @@
 import { Logo } from "./Logo";
 import { WhatsAppLink } from "./WhatsAppLink";
+import { PhoneLink } from "./PhoneLink";
 import { whatsappLink, business } from "@/lib/business";
 import { MessageCircle, Phone } from "lucide-react";
 
@@ -24,14 +25,15 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <a
+          <PhoneLink
+            location="header"
             href={business.phone.mobile.href}
             className="hidden h-11 items-center gap-2 rounded-full px-3 text-sm font-medium text-navy-800 transition hover:bg-navy-50 sm:inline-flex"
             aria-label={`Telefonar para ${business.phone.mobile.display}`}
           >
             <Phone className="h-4 w-4 text-brand-600" aria-hidden="true" />
             {business.phone.mobile.display}
-          </a>
+          </PhoneLink>
           <WhatsAppLink
             location="header"
             href={whatsappLink()}
